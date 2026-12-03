@@ -1,63 +1,68 @@
 
+// ==================================
 // LA H 513 SOCCER CLUB
 // JavaScript Interactive Features
+// ==================================
 
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
 
     // FEATURE 1: DARK MODE SWITCHER
 
     const themeToggle = document.querySelector("#themeToggle");
 
-    themeToggle.addEventListener("click", function() {
+    if (themeToggle) {
 
-        document.body.classList.toggle("dark-mode");
+        themeToggle.addEventListener("click", function () {
 
-        if (document.body.classList.contains("dark-mode")) {
+            // Toggle dark mode on the page
+            document.body.classList.toggle("dark-mode");
 
-            themeToggle.textContent = "☀️ Light Mode";
+            // Check which theme is active
+            const isDarkMode =
+                document.body.classList.contains("dark-mode");
 
-        } else {
+            // Update the button text
+            if (isDarkMode) {
+                themeToggle.textContent = "☀️ Light Mode";
+            } else {
+                themeToggle.textContent = "🌙 Dark Mode";
+            }
 
-            themeToggle.textContent = "🌙 Dark Mode";
+        });
 
-        }
-
-    });
+    }
 
 
-    // FEATURE 2: INTERACTIVE FAQ
+    // FEATURE 2: INTERACTIVE FAQ ACCORDION
 
     const questions = document.querySelectorAll(".faq-question");
 
-    questions.forEach(function(question) {
+    questions.forEach(function (question) {
 
-        question.addEventListener("click", function() {
+        question.addEventListener("click", function () {
 
+            // Find the FAQ item
             const faqItem = question.parentElement;
 
             // Open or close the answer
             faqItem.classList.toggle("active");
 
-            // Update the accessibility information
+            // Update accessibility information
             const isOpen = faqItem.classList.contains("active");
 
             question.setAttribute("aria-expanded", isOpen);
 
-            // Change the arrow
-            const arrow = question.querySelector(".faq-arrow");
-
-            if (isOpen) {
-
-                arrow.textContent = "▲";
-
-            } else {
-
-                arrow.textContent = "▼";
-
-            }
-
         });
 
+    });
+
+
+    // FEATURE 3: CURRENT YEAR IN FOOTER
+
+    const yearElements = document.querySelectorAll(".current-year");
+
+    yearElements.forEach(function (element) {
+        element.textContent = new Date().getFullYear();
     });
 
 });
