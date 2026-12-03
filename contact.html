@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,23 +6,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contact LA H 513</title>
+    <meta name="description" content="Contact LA H 513 Soccer Club for information about youth soccer, player development, and opportunities.">
+
+    <title>Contact Us | LA H 513 Soccer Club</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
+    <!-- HEADER -->
+    <header class="site-header">
 
-        <h1>LA H 513 Soccer Club</h1>
+        <div class="header-content">
 
-        <p>Helping players improve every day.</p>
+            <img src="la h logo.jpg"
+                 alt="LA H 513 Soccer Club logo"
+                 class="logo">
 
-        <nav>
+            <div class="header-text">
+                <h1>LA H 513 Soccer Club</h1>
+                <p>Helping players improve every day.</p>
+            </div>
+
+        </div>
+
+        <nav aria-label="Main navigation">
             <a href="Index.html">Home</a>
             <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+
+            <button id="themeToggle" type="button">
+                🌙 Dark Mode
+            </button>
         </nav>
 
     </header>
@@ -29,61 +47,209 @@
 
     <main>
 
-        <section class="welcome">
+        <!-- CONTACT INTRODUCTION -->
+        <section class="hero">
 
-            <h2>Get in Touch</h2>
+            <div class="hero-content">
+
+                <p class="section-label">GET IN TOUCH</p>
+
+                <h2>We Would Love to Hear From You!</h2>
+
+                <p>
+                    Have questions about LA H 513, player
+                    development, or future soccer opportunities?
+                    Reach out to us!
+                </p>
+
+                <a href="mailto:allenalvarezbenitez07@gmail.com"
+                   class="cta-button">
+                    Email LA H 513
+                </a>
+
+            </div>
+
+            <img src="la h team pic with trophy.jpeg"
+                 alt="LA H 513 soccer team celebrating"
+                 class="main-picture">
+
+        </section>
+
+
+        <!-- CONTACT INFORMATION -->
+        <section class="mission section-container">
+
+            <p class="section-label">CONTACT INFORMATION</p>
+
+            <h2>Connect With LA H 513</h2>
+
+            <h3>Email Us</h3>
 
             <p>
-                Follow LA H 513 on Instagram for club updates,
-                soccer news, pictures, and more.
+                <a href="mailto:allenalvarezbenitez07@gmail.com">
+                    allenalvarezbenitez07@gmail.com
+                </a>
+            </p>
+
+            <h3>Follow Us on Instagram</h3>
+
+            <p>
+                Follow our Instagram for club updates,
+                soccer pictures, news, and more.
             </p>
 
             <p>
                 <a href="https://www.instagram.com/la_h_513/"
                    target="_blank"
                    rel="noopener noreferrer">
-                    LA H 513 on Instagram
+                    @la_h_513
                 </a>
             </p>
 
         </section>
 
 
-        <section class="goal">
+        <!-- CEO INTRODUCTION -->
+        <section class="leadership section-container">
 
-            <h2>About the CEO</h2>
+            <p class="section-label">CLUB LEADERSHIP</p>
+
+            <h2>Meet the CEO</h2>
+
+            <h3>Allen Alvarez</h3>
 
             <p>
-                My name is Allen, and I am the CEO of LA H 513 Soccer Club.
-                I created LA H 513 because I have a strong passion for
-                soccer and helping young players improve.
+                My name is Allen Alvarez, and I am the CEO
+                of LA H 513 Soccer Club. I created LA H 513
+                because of my passion for soccer and my
+                interest in helping young players improve.
             </p>
 
             <p>
-                I have experience coaching young soccer players and
-                working with different age groups. My goal is to help
-                players develop their skills, confidence, teamwork,
-                and love for the game.
+                I have experience coaching youth soccer
+                players across different age groups.
+                My experience includes planning practices,
+                evaluating game film, organizing teams,
+                and helping players develop their skills.
+            </p>
+
+            <p>
+                I am also studying Sports Management and
+                Computer Science at Mount St. Joseph University.
+                I hope to combine my education and soccer
+                experience to continue growing in the
+                sports industry.
+            </p>
+
+            <p>
+                My vision is to create a welcoming soccer
+                community where players from every race,
+                gender, and background have an opportunity
+                to learn, compete, and grow.
             </p>
 
         </section>
 
 
-        <section class="team">
+        <!-- CLUB GOALS -->
+        <section class="values section-container">
+
+            <p class="section-label">OUR FUTURE</p>
 
             <h2>My Goals for LA H 513</h2>
 
-            <p>
-                I want LA H 513 to be a place where players can learn,
-                work hard, have fun, and become better every day.
-                I also want to create a positive environment where
-                players feel supported on and off the field.
-            </p>
+            <div class="values-list">
+
+                <div>
+                    <h3>Player Development</h3>
+                    <p>
+                        Help players improve their technical
+                        skills and understanding of soccer.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Diversity</h3>
+                    <p>
+                        Build one of Cincinnati's most welcoming
+                        and diverse soccer communities.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>More Opportunities</h3>
+                    <p>
+                        Help more young athletes access
+                        opportunities to participate in soccer.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Community</h3>
+                    <p>
+                        Create a positive environment where
+                        players and families feel included.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT FORM -->
+        <section class="faq section-container">
+
+            <p class="section-label">SEND US A MESSAGE</p>
+
+            <h2>Contact Form</h2>
 
             <p>
-                As the club continues to grow, I hope to help more
-                players reach their goals through soccer.
+                Have a question? Fill out the form below
+                to prepare an email to our club.
             </p>
+
+            <form id="contactForm">
+
+                <label for="name">Full Name</label>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+
+                <label for="email">Email Address</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="subject">Subject</label>
+
+                <input type="text"
+                       id="subject"
+                       name="subject"
+                       placeholder="What is your message about?"
+                       required>
+
+                <label for="message">Your Message</label>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+                <button type="submit" class="cta-button">
+                    Prepare Email
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </form>
 
         </section>
 
@@ -91,9 +257,32 @@
     </main>
 
 
-    <footer>
+    <!-- FOOTER -->
+    <footer class="site-footer">
 
-        <p>&copy; 2026 LA H 513 Soccer Club</p>
+        <h3>LA H 513 Soccer Club</h3>
+
+        <p>Helping players improve every day.</p>
+
+        <div class="footer-links">
+
+            <a href="Index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p>
+            Email:
+            <a href="mailto:allenalvarezbenitez07@gmail.com">
+                allenalvarezbenitez07@gmail.com
+            </a>
+        </p>
+
+        <p>
+            &copy; <span class="current-year"></span>
+            LA H 513 Soccer Club. All rights reserved.
+        </p>
 
     </footer>
 
